@@ -146,6 +146,31 @@ The roadmap provides direction; AI helps maintain operational memory, evidence, 
 - Closure requires evidence.
 - Material changes feed back into project context and the roadmap.
 
+## Project lifecycle
+
+Projects open, operate and close. The architecture treats closure as a first-class step rather than abandonment:
+
+```text
+Open project
+→ Operate under its own context, sources and authority
+→ Close: record final state and where each source now lives
+→ Extract proven methods into project-neutral capability notes
+→ Consolidate or retire working files with verification
+→ Keep a pointer, not a copy
+```
+
+Consolidation of files follows the same discipline as any consequential action: inventory first, an approved proposal, a verified copy (for example by content hash) before anything is removed, and a recorded outcome.
+
+## One architecture, several instances
+
+The same architecture can run as several independent instances: one per person, plus shared project environments inside an organization. Each instance keeps its own context, sources and authority. They share methods and templates, not private content.
+
+Separating instances keeps personal, family, academic and corporate work from leaking into each other, while still letting a proven capability move between them deliberately.
+
+## Knowledge as a service
+
+Inside an organization, durable knowledge can be served to AI clients rather than copied into them: a version-controlled knowledge base and a governed analytical layer exposed through a tool server with organizational sign-in. The service applies visibility per person, returns citations, and records unanswered questions as knowledge gaps. When it exposes operational data, it should be read-only, approved per person and logged. See the [Operating Company case study](case-studies/operating-company.md).
+
 ## Manual core, scoped automation
 
 The OS core is intentionally simple and manual. A project may automate meeting processing, research collection, task updates, follow-up, testing, or artifact production when the workflow, authority, error handling, and validation criteria are clear.

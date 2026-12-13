@@ -169,6 +169,75 @@ Read project instructions
 
 An engineering role can be performed by a person, one AI environment, or multiple bounded tools. This document does not establish autonomous agent identity or grant deployment, merge, deletion, or production authority.
 
+## Organizational Knowledge Service
+
+Exposes an organization's canonical knowledge — glossary, business rules, processes, product structure and decisions — to any authorized AI client as a shared service rather than as copies pasted into individual conversations.
+
+The capability should provide:
+
+- version-controlled documents as the canonical source;
+- a separation between current **state** (rules, definitions, processes) and dated **records** (briefs, decisions, delivery notes);
+- visibility tiers applied per signed-in person;
+- search and retrieval that return citations to the source document;
+- a way for clients to report unanswered questions as knowledge gaps;
+- organizational sign-in, so access follows the person rather than the tool.
+
+The service makes the knowledge base the first stop for an AI client. It does not make generated answers canonical: the cited document is. Read-only access, per-person approval, query logging and blocked sensitive fields are the minimum for exposing operational data this way. See the [Operating Company case study](case-studies/operating-company.md).
+
+## Governed Operational Analytics
+
+Answers quantitative questions from a curated analytical layer whose definitions come from the canonical knowledge base.
+
+Typical flow:
+
+```text
+Question
+→ read the governing definition or business rule
+→ inspect the governed schema and its freshness
+→ query using that definition
+→ reconcile against prior figures where they exist
+→ report the number with its definition, source view and freshness
+```
+
+The analytical layer should exclude personal data by construction, publish a freshness timestamp per view, and remain a derivative of the operational systems, which stay canonical for live state. Discrepancies against earlier reports are surfaced with their likely cause for a human decision, not silently corrected.
+
+## System Migration and Reconciliation
+
+Replaces a legacy system without creating a period where nobody knows which number is right.
+
+Typical flow:
+
+```text
+Copy legacy data into a separate, clearly labelled area
+→ match entities on natural keys
+→ review differences with the people who operate the data
+→ reconcile balances between old and new to an agreed tolerance
+→ declare the new system official from a fixed date
+→ legacy read-only, then switched off
+```
+
+Independent sources (for example invoicing and payment-processor records) are used to reconcile against external accounting. Personal data in migration copies and backups needs an explicit owner, location and retention decision.
+
 ## Capability compounding
 
 Capabilities compound when their outputs remain portable and reusable. Meeting intelligence can create evidence for commercial analysis. Research can resolve roadmap questions. Geospatial work can produce decision support. Decisions can create bounded tasks. Verification can close them with evidence. Updated context lets the next provider continue without reconstructing the work from conversation history.
+
+## Packaging capabilities as skills
+
+A capability that recurs is worth packaging. During the second half of 2026 several capabilities were packaged as installable **skills**: a short instruction file plus any supporting scripts or templates, loaded by the AI environment only when the task matches.
+
+Examples, described at category level:
+
+- a cost-modeling method for cross-border compensation, extracted from a closed project and reused elsewhere;
+- a personal-administration workflow that captures receipts and payments into a governed ledger;
+- an academic-deliverable workflow that applies a program's format and evaluation criteria.
+
+A skill is a portable form of a capability, not a grant of authority. It carries the method, never the project's data, and it should name the canonical destination for its outputs.
+
+## Capability extraction at project closure
+
+A project can end without its capabilities disappearing.
+
+When a project closes, its operating repository is reviewed for methods that proved themselves in practice. Those methods are extracted into a project-neutral note — methods only, no data, contacts, vocabulary or proprietary content — and labelled as supporting, non-normative material. Another project adopts a pattern only through its own decision.
+
+Patterns that were tried but not proven are recorded as such, so later projects do not adopt them on borrowed evidence.

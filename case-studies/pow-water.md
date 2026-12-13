@@ -124,3 +124,11 @@ Meeting intelligence produces structured evidence. Research strengthens or chall
 - Current state is verified before material decisions or actions.
 - Automated workflows have bounded triggers, permissions, failure handling, and escalation.
 - Private data and derived commercial intelligence are excluded from public documentation.
+
+## Closure
+
+The POW Water operating environment has since been formally closed. Closure followed the [project lifecycle](../ARCHITECTURE.md#project-lifecycle): final state and source locations were recorded, working files were consolidated with verification before any removal, and the methods that proved themselves were extracted into project-neutral capability notes.
+
+Among the patterns judged proven and reusable: the meeting-to-task pipeline, a scheduled review of open questions, a weekly check of whether earlier recommendations were acted on, confidence-coded knowledge, auto-closure of tasks with a human veto window, and a minimal decision record. Patterns that were attempted but not proven were recorded as such.
+
+The project ended; its capabilities did not.

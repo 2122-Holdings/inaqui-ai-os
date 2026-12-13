@@ -8,7 +8,7 @@ It gives each project persistent context, canonical sources, operating rules and
 
 The model can change without rebuilding the project from scratch.
 
-In practice, I have used this architecture across business operations and software engineering — from meeting intelligence, research, GIS and follow-up to architectural decisions, engineering workflows and verification.
+In practice, I have used this architecture across business operations, software engineering and running a line of business inside an operating company — from meeting intelligence, research, GIS and follow-up to architectural decisions, agent-built systems, migrations, governed analytics and verification.
 
 Interchangeable refers to continuity across execution environments, not equivalent model capabilities.
 
@@ -46,7 +46,15 @@ Engineering work can move between execution environments without making conversa
 
 [Explore the sanitized PhotoVault case study](case-studies/photovault.md).
 
-Together, the two projects show how the same continuity architecture can support substantially different operating environments without forcing them into one workflow or source system.
+### Operating Company — Governance-First, Agent-Built
+
+The most recent application runs inside an operating company. Taking responsibility for a line of business and its system, I set up governance before code (canonical model, confidence levels, an integrate → improve → invent gate, a decision matrix), kept versioned requirements as the source of truth, built a replacement system mostly with coding agents, and migrated off the legacy app with balances reconciled to the cent.
+
+It also records what did not go well — a decision log that stopped being maintained, and non-software commitments displaced by fast building.
+
+[Explore the sanitized Operating Company case study](case-studies/operating-company.md).
+
+Together, the three projects show how the same continuity architecture can support substantially different operating environments without forcing them into one workflow or source system.
 
 ## From roadmap to execution
 
@@ -116,7 +124,7 @@ Models and tools provide reasoning, research, drafting, coding, analysis or boun
 
 ## Reusable capabilities
 
-The architecture brings together nine reusable capabilities:
+The architecture brings together twelve reusable capabilities:
 
 - Meeting Intelligence
 - Evidence-Based Research
@@ -127,6 +135,11 @@ The architecture brings together nine reusable capabilities:
 - Artifact Generation
 - Source-of-Truth & Confidence Governance
 - Engineering Execution & Verification
+- Organizational Knowledge Service
+- Governed Operational Analytics
+- System Migration and Reconciliation
+
+Recurring capabilities can be packaged as installable skills, and capabilities proven in a project are extracted when that project closes, so they outlive it.
 
 Capabilities developed or proven in one project can be adapted and reused in another while each project retains its own context, sources and authority boundaries.
 
@@ -145,9 +158,11 @@ The architecture keeps evidence, recommendations, decisions, execution and valid
 - [How I Work With AI](HOW_I_WORK_WITH_AI.md) — an operator's perspective on using persistent context to connect strategy, information and execution
 - [Architecture](ARCHITECTURE.md) — system layers, source authority, handoffs and the operating loop
 - [Portability](PORTABILITY.md) — how another AI environment resumes a project
-- [Capabilities](CAPABILITIES.md) — the nine reusable operating capabilities
+- [Capabilities](CAPABILITIES.md) — the twelve reusable operating capabilities, skills and closure extraction
 - [POW Water](case-studies/pow-water.md) — sanitized business-operations case study
 - [PhotoVault](case-studies/photovault.md) — sanitized software-engineering case study
+- [Operating Company](case-studies/operating-company.md) — sanitized operating-company case study
+- [Changelog](CHANGELOG.md) — what changed in the architecture and when
 - [Security and boundaries](SECURITY_AND_BOUNDARIES.md) — disclosure and source-handling rules
 - [Contributing](CONTRIBUTING.md) — contribution and review expectations
 
