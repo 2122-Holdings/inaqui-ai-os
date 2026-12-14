@@ -48,7 +48,7 @@ Engineering work can move between execution environments without making conversa
 
 ### Operating Company — Governance-First, Agent-Built
 
-The most recent application runs inside an operating company. Taking responsibility for a line of business and its system, I set up governance before code (canonical model, confidence levels, an integrate → improve → invent gate, a decision matrix), kept versioned requirements as the source of truth, built a replacement system mostly with coding agents, and migrated off the legacy app with balances reconciled to the cent.
+The most recent application runs inside an operating company. Taking responsibility for a line of business and its system, I set up governance before code (canonical model, confidence levels, an integrate → improve → invent gate, a decision matrix), kept versioned requirements as the source of truth, built a replacement system mostly with coding agents, and migrated off the legacy app with balances reconciled to the cent. Development runs in separate lanes — a coding agent that opens pull requests, a deployment agent that acts only with authorization, an external developer for infrastructure, and a human reviewer who merges — governed by a single `AGENTS.md`, capability cards and CI.
 
 It also records what did not go well — a decision log that stopped being maintained, and non-software commitments displaced by fast building.
 

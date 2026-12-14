@@ -8,7 +8,7 @@ Summarizes work from mid-September to December 2026.
 
 ### Added
 
-- **Operating Company** case study: governance before code, versioned requirements, a replacement system built mostly with coding agents, migration with reconciliation to the cent, a read-only knowledge service for agents (in review, not deployed) and an honest lessons section.
+- **Operating Company** case study: governance before code, versioned requirements, a replacement system built mostly with coding agents, migration with reconciliation to the cent, a read-only knowledge service for agents (in review, not deployed), how the development agents work today (lanes, repository rules, capability cards, CI and review) and an honest lessons section.
 - Three capabilities, bringing the total to twelve:
   - **Organizational Knowledge Service**;
   - **Governed Operational Analytics** (rule first, then the number; freshness and definitions always reported; personal data excluded by construction);
